@@ -14,8 +14,8 @@ This project implements common scheduling algorithms used in operating system ke
 ## Supported Languages
 
 - C
-- Python
-- Rust
+- Python (planned)
+- Rust (planned)
 - Java (planned)
 
 Each implementation follows the same logic to highlight how different languages handle systems-style programming.
